@@ -2,7 +2,7 @@
 
 Una calculadora básica en Python que soporta las operaciones fundamentales.
 
-## Instalacion
+## Instalación
 
 ```bash
 pip install -r requirements.txt
@@ -13,16 +13,18 @@ pip install -r requirements.txt
 ```python
 from calculadora import sumar, restar, multiplicar, dividir
 
-resultado = sumar(5, 3)   # 8
-resultado = restar(10, 4) # 6
+resultado = sumar(5, 3)       # 8
+resultado = restar(10, 4)     # 6
+resultado = multiplicar(3, 4) # 12
+resultado = dividir(10, 2)    # 5.0
 ```
 
 ## Operaciones disponibles
 
 - Suma
 - Resta
-- Multiplicacion
-- Division
+- Multiplicación
+- División (lanza `ValueError` si el divisor es cero)
 
 ## Contribuciones
 
